@@ -1,1 +1,3 @@
 #Machine Learning Notes
+##[Algorithms in ipython notebooks](https://github.com/rasbt/algorithms_in_ipython_notebooks)
+This repository is meant to be a growing collection of interesting and useful algorithms implemented in Python and presented in IPython notebooks. IPython notebooks, because they offer a convenient way for describing the algorithm, benchmarking, maybe even visualization, and eventually sharing and viewing.
